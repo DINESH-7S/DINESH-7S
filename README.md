@@ -18,4 +18,14 @@ Second-year B.Tech student in AI & Data Science at SNS College of Technology, Co
 
 **[LeetCode](https://github.com/DINESH-7S/leetcode)**<br>Python solutions, one folder per problem.<br>![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&labelColor=151B2E&style=flat)
 
+## Tech stack
+
+<img src="assets/stack.svg?v=4" alt="Tech stack: Python, TypeScript, JavaScript, scikit-learn, Qdrant, pgvector, FastAPI, PostgreSQL, Supabase, Node.js, React, Next.js, Streamlit, Git" width="100%">
+
+- **Languages:** Python for services, evaluation and tests; TypeScript and JavaScript for the web front ends.
+- **ML and retrieval:** scikit-learn models, plus Qdrant and pgvector for vector search, measured by hit rate and MRR.
+- **Backend and data:** FastAPI and Node.js APIs, PostgreSQL and Supabase for storage, APScheduler for repeating jobs.
+- **Frontend:** React and Next.js apps, Streamlit for quick evaluation dashboards.
+- **Practice:** Git and GitHub Actions CI on every project, data structures and algorithms on LeetCode.
+
 <img src="assets/footer.svg" alt="Open to internships: quant development, quant research and ML engineering" width="100%">
