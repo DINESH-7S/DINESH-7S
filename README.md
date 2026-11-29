@@ -2,22 +2,20 @@
 
 ![Open to internships](https://img.shields.io/badge/open%20to-internships-4FD1B5?logo=target&logoColor=4FD1B5&labelColor=151B2E&style=flat) ![Location](https://img.shields.io/badge/Coimbatore-India-8A91A8?logo=googlemaps&logoColor=white&labelColor=151B2E&style=flat) [![LinkedIn](https://img.shields.io/badge/LinkedIn-dineshnleo-0A66C2&labelColor=151B2E&style=flat)](https://www.linkedin.com/in/dineshnleo/) [![Resume](https://img.shields.io/badge/Resume-PDF-F2677A?logo=adobeacrobatreader&logoColor=white&labelColor=151B2E&style=flat)](https://github.com/DINESH-7S/DINESH-7S/blob/main/Dinesh_N_Resume.pdf)
 
-B.Tech in AI & Data Science (second year), SNS College of Technology, Coimbatore. I work on market microstructure and trading infrastructure, and on retrieval systems that are evaluated rather than demoed. Looking for quant developer, quant research or ML engineering internships.
+Second-year B.Tech student in AI & Data Science at SNS College of Technology, Coimbatore. I build trading infrastructure and retrieval systems, and test them properly. Looking for quant developer, quant research or ML engineering internships.
 
-## Selected projects
+## Projects
 
-[**lob-sim**](https://github.com/DINESH-7S/lob-sim): limit order book, matching engine and market simulator, built in public (week 1 of 6). Strict price-time priority, limit and market orders, GTC / IOC / FOK, O(1) cancel, integer tick prices, randomised invariant tests (the book never crosses, no overfills) and CI. Next: deterministic replay, Hawkes-process order flow, an Avellaneda-Stoikov market maker, and a C++ port with p99 latency benchmarks.
+**[lob-sim](https://github.com/DINESH-7S/lob-sim)**<br>Limit order book and matching engine with price-time priority, built in public. Replay, market making and a C++ port are next.<br>![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&labelColor=151B2E&style=flat) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white&labelColor=151B2E&style=flat)
 
-[**InsightEngine**](https://github.com/DINESH-7S/insightengine): RAG system with five retrieval strategies and an evaluation harness that reports hit rate, MRR and latency per strategy. Tests and CI. *FastAPI, Qdrant, Streamlit.*
+**[InsightEngine](https://github.com/DINESH-7S/insightengine)**<br>RAG system that compares five retrieval strategies on hit rate, MRR and latency.<br>![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&labelColor=151B2E&style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white&labelColor=151B2E&style=flat) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?logo=qdrant&logoColor=white&labelColor=151B2E&style=flat) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white&labelColor=151B2E&style=flat)
 
-[**DHRUV**](https://github.com/DINESH-7S/dhruv-ai): Smart India Hackathon 2026 prototype (SIH26063), a bilingual polar-science archive with page-cited answers and human approval before publishing. On a 32-question hand-checked test set: 26/26 in-archive facts correct with the right source, 5/6 out-of-archive questions correctly refused. Team lead, full stack. *Next.js, Supabase, pgvector.*
+**[DHRUV](https://github.com/DINESH-7S/dhruv-ai)**<br>Smart India Hackathon 2026 polar-science archive with page-cited answers: 26/26 in-archive facts correct, 5/6 out-of-archive questions refused. Team lead.<br>![Next.js](https://img.shields.io/badge/Next.js-444444?logo=nextdotjs&logoColor=white&labelColor=151B2E&style=flat) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white&labelColor=151B2E&style=flat) ![pgvector](https://img.shields.io/badge/pgvector-4169E1?logo=postgresql&logoColor=white&labelColor=151B2E&style=flat)
 
-[**ElderGuard AI**](https://github.com/DINESH-7S/elderguard-ai): elder-care platform with medicine alarms that repeat until acknowledged and a tiered SOS escalation (2 / 5 / 10 minutes). Team lead. *React, FastAPI, APScheduler.*
+**[ElderGuard AI](https://github.com/DINESH-7S/elderguard-ai)**<br>Elder-care platform with medicine alarms that repeat until acknowledged and tiered SOS escalation. Team lead.<br>![React](https://img.shields.io/badge/React-2B8CB3?logo=react&logoColor=white&labelColor=151B2E&style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white&labelColor=151B2E&style=flat) ![APScheduler](https://img.shields.io/badge/APScheduler-7F88A6?labelColor=151B2E&style=flat)
 
-[**SmartAttend**](https://github.com/DINESH-7S/SmartAttend): QR attendance with 60-second codes and proxy-marking checks, with [@bhoopesh282008](https://github.com/bhoopesh282008). *Node, React, scikit-learn.*
+**[SmartAttend](https://github.com/DINESH-7S/SmartAttend)**<br>QR attendance with 60-second codes and proxy-marking checks, built with [@bhoopesh282008](https://github.com/bhoopesh282008).<br>![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white&labelColor=151B2E&style=flat) ![React](https://img.shields.io/badge/React-2B8CB3?logo=react&logoColor=white&labelColor=151B2E&style=flat) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white&labelColor=151B2E&style=flat)
 
-[LeetCode solutions](https://github.com/DINESH-7S/leetcode) in Python, one folder per problem.
-
-<img src="assets/stack.svg?v=3" alt="Stack: Python, TypeScript, JavaScript, scikit-learn, Qdrant, pgvector, FastAPI, PostgreSQL, Supabase, Node.js, React, Next.js, Streamlit, Git" width="100%">
+**[LeetCode](https://github.com/DINESH-7S/leetcode)**<br>Python solutions, one folder per problem.<br>![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&labelColor=151B2E&style=flat)
 
 <img src="assets/footer.svg" alt="Open to internships: quant development, quant research and ML engineering" width="100%">
