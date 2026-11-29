@@ -10,12 +10,18 @@ I work on market microstructure and trading infrastructure, and on retrieval sys
 
 [![lob-sim CI](https://img.shields.io/github/actions/workflow/status/DINESH-7S/lob-sim/ci.yml?label=lob-sim%20CI&logo=githubactions&logoColor=white&labelColor=151B2E&style=flat)](https://github.com/DINESH-7S/lob-sim/actions) [![lob-sim last commit](https://img.shields.io/github/last-commit/DINESH-7S/lob-sim?label=lob-sim%20last%20commit&logo=git&logoColor=white&color=7FB2FF&labelColor=151B2E&style=flat)](https://github.com/DINESH-7S/lob-sim/commits)
 
-<img src="assets/projects.svg?v=2" alt="Selected projects: lob-sim, DHRUV, InsightEngine and ElderGuard AI" width="100%">
+## Selected projects
 
-[![lob-sim](https://img.shields.io/badge/lob--sim-repo-4FD1B5?logo=github&logoColor=white&labelColor=151B2E&style=flat)](https://github.com/DINESH-7S/lob-sim) [![DHRUV](https://img.shields.io/badge/DHRUV-repo-9B8CFF?logo=github&logoColor=white&labelColor=151B2E&style=flat)](https://github.com/DINESH-7S/dhruv-ai) [![InsightEngine](https://img.shields.io/badge/InsightEngine-repo-7FB2FF?logo=github&logoColor=white&labelColor=151B2E&style=flat)](https://github.com/DINESH-7S/insightengine) [![ElderGuard AI](https://img.shields.io/badge/ElderGuard%20AI-repo-F2677A?logo=github&logoColor=white&labelColor=151B2E&style=flat)](https://github.com/DINESH-7S/elderguard-ai) [![SmartAttend](https://img.shields.io/badge/SmartAttend-repo-8A91A8?logo=github&logoColor=white&labelColor=151B2E&style=flat)](https://github.com/DINESH-7S/SmartAttend) [![LeetCode](https://img.shields.io/badge/leetcode-repo-F5C26B?logo=github&logoColor=white&labelColor=151B2E&style=flat)](https://github.com/DINESH-7S/leetcode)
+[**InsightEngine**](https://github.com/DINESH-7S/insightengine): RAG system with five retrieval strategies and an evaluation harness that reports hit rate, MRR and latency per strategy. Tests and CI. *FastAPI, Qdrant, Streamlit.*
 
-SmartAttend is a QR attendance system with 60-second codes and proxy-marking checks, built with [@bhoopesh282008](https://github.com/bhoopesh282008) (Node, React, scikit-learn). The LeetCode repo holds my Python solutions, one folder per problem.
+[**DHRUV**](https://github.com/DINESH-7S/dhruv-ai): Smart India Hackathon 2026 prototype (SIH26063), a bilingual polar-science archive with page-cited answers and human approval before publishing. On a 32-question hand-checked test set: 26/26 in-archive facts correct with the right source, 5/6 out-of-archive questions correctly refused. Team lead, full stack. *Next.js, Supabase, pgvector.*
+
+[**ElderGuard AI**](https://github.com/DINESH-7S/elderguard-ai): elder-care platform with medicine alarms that repeat until acknowledged and a tiered SOS escalation (2 / 5 / 10 minutes). Team lead. *React, FastAPI, APScheduler.*
+
+[**SmartAttend**](https://github.com/DINESH-7S/SmartAttend): QR attendance with 60-second codes and proxy-marking checks, with [@bhoopesh282008](https://github.com/bhoopesh282008). *Node, React, scikit-learn.*
+
+[LeetCode solutions](https://github.com/DINESH-7S/leetcode) in Python, one folder per problem.
 
 <img src="assets/stack.svg?v=2" alt="Stack: Python, TypeScript, JavaScript, scikit-learn, Qdrant, pgvector, FastAPI, PostgreSQL, Supabase, React, Next.js" width="100%">
 
-<img src="assets/footer.svg" alt="Open to internships: quant development, quant research and ML engineering" width="100%">
+<img src="assets/footer.svg?v=2" alt="Open to internships: quant development, quant research and ML engineering" width="100%">
