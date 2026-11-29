@@ -1,4 +1,4 @@
-# Dinesh N
+<img src="assets/header.svg" alt="Dinesh N: AI and data science student building trading systems and retrieval systems" width="100%">
 
 B.Tech in AI & Data Science (second year), SNS College of Technology, Coimbatore.
 
