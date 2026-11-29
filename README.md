@@ -15,6 +15,8 @@ The README marks what is built and what is not.
 
 ## Selected projects
 
+<img src="assets/projects.svg" alt="Project highlights: lob-sim, DHRUV, InsightEngine and ElderGuard AI" width="100%">
+
 **[InsightEngine](https://github.com/DINESH-7S/insightengine)**: RAG system with five retrieval strategies and an evaluation harness that reports hit rate, MRR and latency per strategy. Tests and CI. *FastAPI, Qdrant, Streamlit.*
 
 **[DHRUV](https://github.com/DINESH-7S/dhruv-ai)**: Smart India Hackathon 2026 prototype (SIH26063), a bilingual polar-science archive with page-cited answers and human approval before publishing. On a 32-question hand-checked test set: 26/26 in-archive facts correct with the right source, 5/6 out-of-archive questions correctly refused. Team lead, full stack. *Next.js, Supabase, pgvector.*
