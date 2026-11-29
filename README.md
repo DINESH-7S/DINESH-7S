@@ -2,15 +2,11 @@
 
 ![Open to internships](https://img.shields.io/badge/open%20to-internships-4FD1B5?logo=target&logoColor=4FD1B5&labelColor=151B2E&style=flat) ![Location](https://img.shields.io/badge/Coimbatore-India-8A91A8?logo=googlemaps&logoColor=white&labelColor=151B2E&style=flat) [![LinkedIn](https://img.shields.io/badge/LinkedIn-dineshnleo-0A66C2&labelColor=151B2E&style=flat)](https://www.linkedin.com/in/dineshnleo/) [![Resume](https://img.shields.io/badge/Resume-PDF-F2677A?logo=adobeacrobatreader&logoColor=white&labelColor=151B2E&style=flat)](https://github.com/DINESH-7S/DINESH-7S/blob/main/Dinesh_N_Resume.pdf)
 
-B.Tech in AI & Data Science (second year), SNS College of Technology, Coimbatore.
-
-I work on market microstructure and trading infrastructure, and on retrieval systems that are evaluated rather than demoed. Looking for quant developer, quant research or ML engineering internships.
-
-<img src="assets/roadmap.svg?v=2" alt="Current work: lob-sim roadmap, week 1 of 6" width="100%">
-
-[![lob-sim CI](https://img.shields.io/github/actions/workflow/status/DINESH-7S/lob-sim/ci.yml?label=lob-sim%20CI&logo=githubactions&logoColor=white&labelColor=151B2E&style=flat)](https://github.com/DINESH-7S/lob-sim/actions) [![lob-sim last commit](https://img.shields.io/github/last-commit/DINESH-7S/lob-sim?label=lob-sim%20last%20commit&logo=git&logoColor=white&color=7FB2FF&labelColor=151B2E&style=flat)](https://github.com/DINESH-7S/lob-sim/commits)
+B.Tech in AI & Data Science (second year), SNS College of Technology, Coimbatore. I work on market microstructure and trading infrastructure, and on retrieval systems that are evaluated rather than demoed. Looking for quant developer, quant research or ML engineering internships.
 
 ## Selected projects
+
+[**lob-sim**](https://github.com/DINESH-7S/lob-sim): limit order book, matching engine and market simulator, built in public (week 1 of 6). Strict price-time priority, limit and market orders, GTC / IOC / FOK, O(1) cancel, integer tick prices, randomised invariant tests (the book never crosses, no overfills) and CI. Next: deterministic replay, Hawkes-process order flow, an Avellaneda-Stoikov market maker, and a C++ port with p99 latency benchmarks.
 
 [**InsightEngine**](https://github.com/DINESH-7S/insightengine): RAG system with five retrieval strategies and an evaluation harness that reports hit rate, MRR and latency per strategy. Tests and CI. *FastAPI, Qdrant, Streamlit.*
 
@@ -22,6 +18,6 @@ I work on market microstructure and trading infrastructure, and on retrieval sys
 
 [LeetCode solutions](https://github.com/DINESH-7S/leetcode) in Python, one folder per problem.
 
-<img src="assets/stack.svg?v=2" alt="Stack: Python, TypeScript, JavaScript, scikit-learn, Qdrant, pgvector, FastAPI, PostgreSQL, Supabase, React, Next.js" width="100%">
+<img src="assets/stack.svg?v=3" alt="Stack: Python, TypeScript, JavaScript, scikit-learn, Qdrant, pgvector, FastAPI, PostgreSQL, Supabase, Node.js, React, Next.js, Streamlit, Git" width="100%">
 
-<img src="assets/footer.svg?v=2" alt="Open to internships: quant development, quant research and ML engineering" width="100%">
+<img src="assets/footer.svg" alt="Open to internships: quant development, quant research and ML engineering" width="100%">
