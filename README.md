@@ -1,4 +1,4 @@
-<img src="assets/header.svg" alt="Dinesh N: AI and data science student building trading systems and retrieval systems" width="100%">
+<img src="assets/header.svg?v=2" alt="Dinesh N: AI and data science student building trading systems and retrieval systems" width="100%">
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1200&color=4FD1B5&center=true&vCenter=true&width=760&lines=AI+and+Data+Science+student;Building+trading+infrastructure;Building+retrieval+systems+with+cited+answers;Open+to+quant+and+ML+internships" alt="Typing banner: AI and Data Science student building trading and retrieval systems"></p>
 
