@@ -19,10 +19,22 @@ NASA Space Apps Challenge 2025, 3rd prize (Coimbatore district). Smart India Hac
 
 ## Tech
 
-<img src="assets/stack.svg?v=4" alt="Tech stack: Python, TypeScript, JavaScript, scikit-learn, Qdrant, pgvector, FastAPI, PostgreSQL, Supabase, Node.js, React, Next.js, Streamlit, Git" width="100%">
+**Languages**
 
-- **Languages:** Python for services, evaluation and tests; TypeScript and JavaScript for the web front ends.
-- **ML and retrieval:** scikit-learn models, plus Qdrant and pgvector for vector search, measured by hit rate and MRR.
-- **Backend and data:** FastAPI and Node.js APIs, PostgreSQL and Supabase for storage, APScheduler for repeating jobs.
-- **Frontend:** React and Next.js apps, Streamlit for quick evaluation dashboards.
-- **Practice:** Git and GitHub Actions CI on every project, data structures and algorithms on LeetCode.
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square)
+
+**ML and retrieval**
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white&style=flat-square) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?logo=qdrant&logoColor=white&style=flat-square) ![pgvector](https://img.shields.io/badge/pgvector-4169E1?logo=postgresql&logoColor=white&style=flat-square)
+
+**Backend and data**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white&style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white&style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=black&style=flat-square)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB&style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white&style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=flat-square)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white&style=flat-square)
