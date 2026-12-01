@@ -61,12 +61,6 @@ Second-year B.Tech student in AI & Data Science at SNS College of Technology, Co
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## Contribution graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DINESH-7S&bg_color=0A0D18&color=4FD1B5&line=7FB2FF&point=F5C26B&area=true&hide_border=true" alt="GitHub contribution activity graph for DINESH-7S" width="100%">
-
-<img src="assets/divider.svg" alt="" width="100%">
-
 ## Open to
 
 Internships in quant development, quant research and ML / FDE engineering, and open-source work on trading infrastructure and retrieval systems.
