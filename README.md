@@ -6,6 +6,17 @@ Second-year B.Tech student in AI & Data Science at SNS College of Technology, Co
 
 **Recognition:** NASA Space Apps Challenge 2025, 3rd prize (Coimbatore district). Smart India Hackathon 2026, cleared the college round with DHRUV.
 
+<img src="assets/divider.svg" alt="" width="100%">
+
+## What I bring
+
+- **Measure first.** InsightEngine compares five retrieval strategies on hit rate, MRR and latency before one is chosen.
+- **Rules that must hold.** lob-sim matches orders by price-time priority and includes replay.
+- **Work with a team.** I led the teams behind DHRUV and ElderGuard AI.
+- **End to end.** React and Next.js front ends on FastAPI and Node.js APIs, with PostgreSQL or Supabase underneath.
+
+<img src="assets/divider.svg" alt="" width="100%">
+
 ## Projects
 
 **[lob-sim](https://github.com/DINESH-7S/lob-sim)**<br>Limit order book and matching engine with price-time priority, built in public. Replay, market making and a C++ port are next.<br>![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&labelColor=151B2E&style=flat) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white&labelColor=151B2E&style=flat)
@@ -20,6 +31,8 @@ Second-year B.Tech student in AI & Data Science at SNS College of Technology, Co
 
 **[LeetCode](https://github.com/DINESH-7S/leetcode)**<br>Python solutions, one folder per problem.<br>![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&labelColor=151B2E&style=flat)
 
+<img src="assets/divider.svg" alt="" width="100%">
+
 ## Tech stack
 
 <img src="assets/stack.svg?v=4" alt="Tech stack: Python, TypeScript, JavaScript, scikit-learn, Qdrant, pgvector, FastAPI, PostgreSQL, Supabase, Node.js, React, Next.js, Streamlit, Git" width="100%">
@@ -29,5 +42,17 @@ Second-year B.Tech student in AI & Data Science at SNS College of Technology, Co
 - **Backend and data:** FastAPI and Node.js APIs, PostgreSQL and Supabase for storage, APScheduler for repeating jobs.
 - **Frontend:** React and Next.js apps, Streamlit for quick evaluation dashboards.
 - **Practice:** Git and GitHub Actions CI on every project, data structures and algorithms on LeetCode.
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## Open to
+
+Internships in quant development, quant research and ML / FDE engineering, and open-source work on trading infrastructure and retrieval systems.
+
+## Connect
+
+- LinkedIn: [dineshnleo](https://www.linkedin.com/in/dineshnleo/)
+- Resume: [PDF](https://github.com/DINESH-7S/DINESH-7S/blob/main/Dinesh_N_Resume.pdf)
+- Location: Coimbatore, India
 
 <img src="assets/footer.svg" alt="Open to internships: quant development, quant research and ML engineering" width="100%">
