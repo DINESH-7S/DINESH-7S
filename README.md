@@ -4,6 +4,8 @@
 
 Second-year B.Tech student in AI & Data Science at SNS College of Technology, Coimbatore. I build trading infrastructure and retrieval systems, and test them properly. Looking for quant developer, quant research or ML engineering internships.
 
+**Recognition:** NASA Space Apps Challenge 2025, 3rd prize (Coimbatore district). Smart India Hackathon 2026, cleared the college round with DHRUV.
+
 ## Projects
 
 **[lob-sim](https://github.com/DINESH-7S/lob-sim)**<br>Limit order book and matching engine with price-time priority, built in public. Replay, market making and a C++ port are next.<br>![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&labelColor=151B2E&style=flat) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white&labelColor=151B2E&style=flat)
