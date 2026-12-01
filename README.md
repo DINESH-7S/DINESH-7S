@@ -1,5 +1,7 @@
 <img src="assets/header.svg" alt="Dinesh N: AI and data science student building trading systems and retrieval systems" width="100%">
 
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1200&color=4FD1B5&center=true&vCenter=true&width=760&lines=AI+and+Data+Science+student;Building+trading+infrastructure;Building+retrieval+systems+with+cited+answers;Open+to+quant+and+ML+internships" alt="Typing banner: AI and Data Science student building trading and retrieval systems"></p>
+
 ![Open to internships](https://img.shields.io/badge/open%20to-internships-4FD1B5?logo=target&logoColor=4FD1B5&labelColor=151B2E&style=flat) ![Location](https://img.shields.io/badge/Coimbatore-India-8A91A8?logo=googlemaps&logoColor=white&labelColor=151B2E&style=flat) [![LinkedIn](https://img.shields.io/badge/LinkedIn-dineshnleo-0A66C2&labelColor=151B2E&style=flat)](https://www.linkedin.com/in/dineshnleo/) [![Resume](https://img.shields.io/badge/Resume-PDF-F2677A?logo=adobeacrobatreader&logoColor=white&labelColor=151B2E&style=flat)](https://github.com/DINESH-7S/DINESH-7S/blob/main/Dinesh_N_Resume.pdf)
 
 Second-year B.Tech student in AI & Data Science at SNS College of Technology, Coimbatore. I build trading infrastructure and retrieval systems, and test them properly. Looking for quant developer, quant research or ML engineering internships.
@@ -17,6 +19,13 @@ Second-year B.Tech student in AI & Data Science at SNS College of Technology, Co
 
 <img src="assets/divider.svg" alt="" width="100%">
 
+## Building now
+
+- **lob-sim:** a six-week open-source limit order book, matching engine and simulator. The Python reference is in place and a C++ port is planned.
+- **PRism:** a team project, a multi-agent reviewer for GitHub pull requests.
+
+<img src="assets/divider.svg" alt="" width="100%">
+
 ## Projects
 
 **[lob-sim](https://github.com/DINESH-7S/lob-sim)**<br>Limit order book and matching engine with price-time priority, built in public. Replay, market making and a C++ port are next.<br>![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&labelColor=151B2E&style=flat) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white&labelColor=151B2E&style=flat)
@@ -30,6 +39,13 @@ Second-year B.Tech student in AI & Data Science at SNS College of Technology, Co
 **[SmartAttend](https://github.com/DINESH-7S/SmartAttend)**<br>QR attendance with 60-second codes and proxy-marking checks, built with [@bhoopesh282008](https://github.com/bhoopesh282008).<br>![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white&labelColor=151B2E&style=flat) ![React](https://img.shields.io/badge/React-2B8CB3?logo=react&logoColor=white&labelColor=151B2E&style=flat) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white&labelColor=151B2E&style=flat)
 
 **[LeetCode](https://github.com/DINESH-7S/leetcode)**<br>Python solutions, one folder per problem.<br>![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&labelColor=151B2E&style=flat)
+
+## Core projects
+
+- **Trading systems:** lob-sim, a matching engine with price-time priority, replay and market making.
+- **Retrieval and AI:** InsightEngine (five retrieval strategies compared) and DHRUV (page-cited answers for a polar-science archive).
+- **Full-stack apps:** ElderGuard AI (medicine alarms and tiered SOS escalation) and SmartAttend (60-second QR codes with proxy-marking checks).
+- **Practice:** LeetCode solutions in Python, one folder per problem.
 
 <img src="assets/divider.svg" alt="" width="100%">
 
@@ -45,13 +61,28 @@ Second-year B.Tech student in AI & Data Science at SNS College of Technology, Co
 
 <img src="assets/divider.svg" alt="" width="100%">
 
+## Contribution graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=DINESH-7S&bg_color=0A0D18&color=4FD1B5&line=7FB2FF&point=F5C26B&area=true&hide_border=true" alt="GitHub contribution activity graph for DINESH-7S" width="100%">
+
+<img src="assets/divider.svg" alt="" width="100%">
+
 ## Open to
 
 Internships in quant development, quant research and ML / FDE engineering, and open-source work on trading infrastructure and retrieval systems.
 
+## Collaboration
+
+Open to working with others on:
+
+- Trading infrastructure: order books, matching engines and simulators
+- Retrieval and RAG systems with measured, cited answers
+- ML and forward-deployed engineering projects
+
 ## Connect
 
 - LinkedIn: [dineshnleo](https://www.linkedin.com/in/dineshnleo/)
+- Email: [nagadinesh610@gmail.com](mailto:nagadinesh610@gmail.com)
 - Resume: [PDF](https://github.com/DINESH-7S/DINESH-7S/blob/main/Dinesh_N_Resume.pdf)
 - Location: Coimbatore, India
 
