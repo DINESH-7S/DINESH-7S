@@ -1,5 +1,7 @@
 # Dinesh N
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1200&color=4FD1B5&center=false&vCenter=true&width=700&height=36&lines=AI+and+Data+Science+student;Building+trading+infrastructure;Building+retrieval+systems+with+cited+answers;Open+to+quant+and+ML+internships" alt="About me: AI and Data Science student building trading and retrieval systems">
+
 Second-year B.Tech student in AI & Data Science at SNS College of Technology, Coimbatore. I build trading infrastructure and retrieval systems. Looking for quant developer, quant research and ML engineering internships.
 
 [LinkedIn](https://www.linkedin.com/in/dineshnleo/) · [Resume](https://github.com/DINESH-7S/DINESH-7S/blob/main/Dinesh_N_Resume.pdf) · [Email](mailto:nagadinesh610@gmail.com)
@@ -16,6 +18,8 @@ NASA Space Apps Challenge 2025, 3rd prize (Coimbatore district). Smart India Hac
 - **[LeetCode](https://github.com/DINESH-7S/leetcode)**: Python solutions, one folder per problem. Stack: Python.
 
 ## Tech
+
+<img src="assets/stack.svg?v=4" alt="Tech stack: Python, TypeScript, JavaScript, scikit-learn, Qdrant, pgvector, FastAPI, PostgreSQL, Supabase, Node.js, React, Next.js, Streamlit, Git" width="100%">
 
 - **Languages:** Python for services, evaluation and tests; TypeScript and JavaScript for the web front ends.
 - **ML and retrieval:** scikit-learn models, plus Qdrant and pgvector for vector search, measured by hit rate and MRR.
